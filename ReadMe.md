@@ -1,7 +1,7 @@
 ## Hi there!
 
 Im fuckingfuck81 (formerly youdontknowmeaf on this platform).
-Im a freelace Tsoder, I code recreationally.
+Im a freelace coder, I code recreationally.
 I like to learn new things, such as GUI libraries but I follow the suckless philosophy so I hate Qt and GTK.
 
 ## Programming languages:
