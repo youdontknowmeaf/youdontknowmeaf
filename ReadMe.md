@@ -20,7 +20,7 @@ I hate overcomplicated shit like Qt or C23.
 - I got the newest Ubuntu Unity on my ThinkPad x230. (:-3)
 - I got Artix on my EeePc (aka. Shitbook)
 - I got Raspberryian on my Raspberry Pi 5.
-From consoles I have:
+- **From consoles I have**:
 - Playstation 1
 - Playstation One
 - Playstation 2 Slim (silver)
